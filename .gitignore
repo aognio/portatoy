@@ -1,0 +1,23 @@
+# Binaries
+/portatoy
+
+# Go build cache
+*.out
+*.exe
+*.test
+*.prof
+
+# Go workspace
+/go.work
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+
+# Extra configuration
+*.conf
